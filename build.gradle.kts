@@ -31,6 +31,8 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
 
+    implementation("com.google.guava:guava:33.5.0-jre")
+
     testImplementation("io.kotest:kotest-framework-engine:6.0.4")
     testImplementation("io.kotest:kotest-runner-junit5:6.0.4")
 
